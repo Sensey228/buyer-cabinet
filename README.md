@@ -1,6 +1,6 @@
 # Снаблайн | Кабинет покупателя
 
-[Открыть демо](https://snab-853933-demo.dusky-birch-5477.chatgpt.site)
+[Открыть демо](https://sensey228.github.io/buyer-cabinet/)
 
 ## Запуск
 
